@@ -5,3 +5,4 @@ sources:
       schema: raw_schema
       tables:
         - name: customerdata
+        - name: raw_orders
